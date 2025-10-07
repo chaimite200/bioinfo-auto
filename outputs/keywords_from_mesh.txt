@@ -1,0 +1,50 @@
+A549 Cells
+*Lung Neoplasms
+Cell Proliferation
+*Antineoplastic Agents
+*Carcinoma, Non-Small-Cell Lung
+Apoptosis
+Male
+Cell Survival
+Gene Expression Regulation, Neoplastic
+Signal Transduction
+Cell Movement
+Drug Screening Assays, Antitumor
+Mice, Nude
+Female
+Mice, Inbred BALB C
+Molecular Structure
+Molecular Docking Simulation
+Structure-Activity Relationship
+Reactive Oxygen Species
+Xenograft Model Antitumor Assays
+Dose-Response Relationship, Drug
+*Adenocarcinoma of Lung
+*Nanoparticles
+*Lung
+*Apoptosis
+Disease Models, Animal
+Neoplasm Invasiveness
+Mice, Inbred C57BL
+*Drug Resistance, Neoplasm
+*Protein Kinase Inhibitors
+*MicroRNAs
+Particle Size
+*Cisplatin
+MCF-7 Cells
+*Antineoplastic Agents, Phytogenic
+*Anti-Inflammatory Agents
+Lung
+Disease Progression
+ErbB Receptors
+Membrane Potential, Mitochondrial
+*Drugs, Chinese Herbal
+Adenocarcinoma of Lung
+Cytokines
+*Pulmonary Fibrosis
+*Signal Transduction
+Drug Delivery Systems
+*Antioxidants
+Antineoplastic Agents
+*Epithelial Cells
+Drug Synergism
